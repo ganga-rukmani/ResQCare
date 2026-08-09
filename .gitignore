@@ -1,0 +1,15 @@
+
+# Spring Boot
+target/
+**/target/
+
+# React / Node
+node_modules/
+**/node_modules/
+
+# Build output
+build/
+dist/
+**/build/
+**/dist/
+
